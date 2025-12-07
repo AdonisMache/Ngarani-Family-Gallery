@@ -13,7 +13,7 @@ export function Footer() {
                 <TreePine className="w-5 h-5 text-primary-foreground" />
               </div>
               <span className="font-display text-xl font-semibold">
-                Family Heritage
+                Ngarani Family Heritage
               </span>
             </div>
             <p className="text-heritage-cream/80 text-sm leading-relaxed">
@@ -55,7 +55,7 @@ export function Footer() {
         <div className="ornament-line mt-8 mb-6 opacity-30" />
 
         <div className="flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-heritage-cream/60">
-          <p>© {new Date().getFullYear()} Family Heritage Platform. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Ngarani Family Heritage Platform. All rights reserved.</p>
           <p className="flex items-center gap-1">
             Made with <Heart className="w-4 h-4 text-heritage-gold fill-heritage-gold" /> for generations to come
           </p>

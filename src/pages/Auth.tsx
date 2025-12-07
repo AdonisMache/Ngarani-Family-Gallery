@@ -94,8 +94,8 @@ export default function Auth() {
               {isLogin ? 'Welcome Back' : 'Join Your Family'}
             </CardTitle>
             <CardDescription className="mt-2">
-              {isLogin 
-                ? 'Sign in to access your family heritage' 
+              {isLogin
+                ? 'Sign in to access Ngarani Family Heritage'
                 : 'Create an account to start preserving memories'}
             </CardDescription>
           </div>

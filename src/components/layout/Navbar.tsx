@@ -39,7 +39,7 @@ export function Navbar() {
               <TreePine className="w-5 h-5 text-primary-foreground" />
             </div>
             <span className="font-display text-xl font-semibold text-foreground hidden sm:block">
-              Family Heritage
+              Ngarani Family Heritage
             </span>
           </Link>
 
